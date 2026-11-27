@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MyPortfolio</h2>
+
+            <button class="menu-toggle" id="menuToggle">☰</button>
+
+            <ul id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeToggle">☀</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h3>Hello, I'm</h3>
+            <h1>Alex Morgan</h1>
+            <h2>I'm a <span id="typing"></span></h2>
+
+            <p>
+                I am a college student passionate about
+                web development, programming and technology.
+            </p>
+
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500"
+                 alt="Profile Photo">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-container">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500"
+                 alt="About me">
+
+            <div>
+                <h3>Who Am I?</h3>
+                <p>
+                    I am Alex Morgan, a computer science student.
+                    I enjoy learning new technologies and creating
+                    useful websites and applications.
+                </p>
+
+                <h3>Career Objective</h3>
+                <p>
+                    To become a skilled software developer and
+                    contribute to innovative technology projects.
+                </p>
+
+                <h3>Interests</h3>
+                <p>Web Development | AI | Programming | Designing</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+            <div class="skill">
+                <h3>HTML - 90%</h3>
+                <div class="progress">
+                    <div style="--progress:90%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <h3>CSS - 85%</h3>
+                <div class="progress">
+                    <div style="--progress:85%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <h3>JavaScript - 75%</h3>
+                <div class="progress">
+                    <div style="--progress:75%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <h3>Python - 70%</h3>
+                <div class="progress">
+                    <div style="--progress:70%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <h3>Artificial Intelligence - 65%</h3>
+                <div class="progress">
+                    <div style="--progress:65%"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <h2 class="section-title">Education</h2>
+
+        <div class="education-container">
+            <div class="education-card">
+                <h3>College Education</h3>
+                <h4>ABC Arts and Science College</h4>
+                <p>B.Sc Computer Science</p>
+                <p>2024 - 2027</p>
+            </div>
+
+            <div class="education-card">
+                <h3>Higher Secondary</h3>
+                <h4>XYZ Higher Secondary School</h4>
+                <p>Computer Science</p>
+                <p>2022 - 2024</p>
+            </div>
+
+            <div class="education-card">
+                <h3>Secondary Education</h3>
+                <h4>XYZ Higher Secondary School</h4>
+                <p>SSLC</p>
+                <p>2021 - 2022</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+                <p>
+                    A personal portfolio website created
+                    using HTML, CSS and JavaScript.
+                </p>
+                <span>HTML | CSS | JavaScript</span>
+                <br><br>
+                <a href="https://github.com/" target="_blank">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <h3>AI Prompt Checker</h3>
+                <p>
+                    A simple application that evaluates
+                    the quality of AI prompts.
+                </p>
+                <span>HTML | CSS | JavaScript</span>
+                <br><br>
+                <a href="https://github.com/" target="_blank">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Student Management System</h3>
+                <p>
+                    A sample application for managing
+                    student information.
+                </p>
+                <span>Python | HTML | CSS</span>
+                <br><br>
+                <a href="https://github.com/" target="_blank">View Project</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications">
+        <h2 class="section-title">Certifications</h2>
+
+        <div class="cert-container">
+            <div class="cert-card">
+                <h3>🏆 Web Development</h3>
+                <p>Web Development Fundamentals</p>
+                <p>2026</p>
+            </div>
+
+            <div class="cert-card">
+                <h3>🏆 Python Programming</h3>
+                <p>Introduction to Python</p>
+                <p>2025</p>
+            </div>
+
+            <div class="cert-card">
+                <h3>🏆 AI Fundamentals</h3>
+                <p>Introduction to Artificial Intelligence</p>
+                <p>2025</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+                <p>Email: alex@example.com</p>
+                <p>Phone: +91 9876543210</p>
+                <p>GitHub: github.com/</p>
+                <p>LinkedIn: linkedin.com/</p>
+            </div>
+
+            <form id="contactForm">
+                <input type="text" id="name"
+                       placeholder="Your Name">
+
+                <input type="email" id="email"
+                       placeholder="Your Email">
+
+                <textarea id="message"
+                          placeholder="Your Message"></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+                <p id="formMessage"></p>
+                <small>Demo form only. No real email will be sent.</small>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Alex Morgan. All Rights Reserved.</p>
+
+        <a href="#home" class="back-top">Back to Top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
